@@ -1,0 +1,19 @@
+{
+  "name": "疼痛记事本",
+  "short_name": "疼痛记事本",
+  "description": "随手记录头痛与身体各部位疼痛、用药缓解与周期健康总结",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ef",
+  "theme_color": "#f5f3ef",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
